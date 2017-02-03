@@ -20,6 +20,8 @@ This application is for mobile devices with Android operating system. It allows 
 - write Card to Nfc TAG
 - change app colour style
 
+### Application data flow
+<img src=https://github.com/marekbodziony/BusinessCardsManagerApp/blob/master/screens/Cards%20flow%20diagram.png>
 ### Used technology:
 Application was developed with **AndroidStudio**. Cards data are stored in **SQLite** Database. Data format for sharing (Bluettoth/NFC) between devices was **JSON**.
 
