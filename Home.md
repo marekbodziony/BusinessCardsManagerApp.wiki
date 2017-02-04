@@ -25,6 +25,7 @@ This application is for mobile devices with Android operating system. It allows 
 ### Used technology:
 Application was developed with **AndroidStudio**. Cards data are stored in **SQLite** Database. Data format for sharing (Bluettoth/NFC) between devices was **JSON**.
 
+### Latest version of BusinessCardsManager can be found [here] (https://github.com/marekbodziony/BusinessCardsManagerApp/issues/11) (ready to install).
 
 ***
 <img src=https://github.com/marekbodziony/BusinessCardsManagerApp/blob/master/screens/BusinessCardManager_main_screen.png>
