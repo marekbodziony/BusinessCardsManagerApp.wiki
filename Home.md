@@ -2,6 +2,8 @@
 
 This application was design and developed by [Marek Bodziony](https://github.com/marekbodziony) and Jacek Kułak as a final project in [Java EE ― produkcja oprogramowania](https://www.pw.edu.pl/Kandydaci/Studia-podyplomowe/Studia-podyplomowe-posiadajace-decyzje-JM-Rektora-na-uruchomienie/Wydzial-Elektroniki-i-Technik-Informacyjnych/Java-EE-produkcja-oprogramowania?&cookiedec=a) on postgraduate studies at Warsaw University of Technology (2016/2017).
 
+You can find our project presentation [here] (https://github.com/marekbodziony/BusinessCardsManagerApp/blob/master/Prezentacja%20projektu.pptx).
+
 ***
 
 
